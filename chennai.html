@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chennai Prediction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Chennai House Prediction</h2>
+        <form id="predictionForm">
+            <input type="number" name="area" placeholder="Area (sqft)" required>
+            <input type="number" name="bhk" placeholder="BHK" required>
+            <input type="number" name="bathroom" placeholder="Bathrooms" required>
+            <input type="number" name="age" placeholder="Age" required>
+
+            <select name="status">
+                <option value="Ready to Move">Ready to Move</option>
+                <option value="Under Construction">Under Construction</option>
+            </select>
+
+            <select name="location">
+                <option value="Adyar">Adyar</option>
+                <option value="Velachery">Velachery</option>
+                <option value="Anna Nagar">Anna Nagar</option>
+            </select>
+
+            <select name="builder">
+                <option value="DLF">DLF</option>
+                <option value="Casagrand">Casagrand</option>
+            </select>
+
+            <button type="submit">Predict</button>
+        </form>
+        <div id="result"></div>
+        <a href="dashboard.html"><button style="margin-top: 10px; background: #7f8c8d;">Back</button></a>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

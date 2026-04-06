@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bengaluru Prediction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Bengaluru House Prediction</h2>
+        <form id="predictionForm">
+            <input type="number" name="sqft" placeholder="Total Sqft" required>
+            <input type="number" name="bath" placeholder="Bathrooms" required>
+            <input type="number" name="age" placeholder="Age" required>
+            <input type="number" name="bhk" placeholder="BHK" required>
+
+            <select name="location">
+                <option value="Whitefield">Whitefield</option>
+                <option value="Indiranagar">Indiranagar</option>
+                <option value="Electronic City">Electronic City</option>
+            </select>
+
+            <button type="submit">Predict</button>
+        </form>
+        <div id="result"></div>
+        <a href="dashboard.html"><button style="margin-top: 10px; background: #7f8c8d;">Back</button></a>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
